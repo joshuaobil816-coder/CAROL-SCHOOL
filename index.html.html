@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Caro Group of Schools — Kisii</title>
+  <meta name="description" content="Caro Group of Schools, Kisii — quality education and caring environment. Contact 0741449727." />
+  <meta name="theme-color" content="#0b6efd" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --brand:#0b6efd;
+      --muted:#6b7280;
+      --bg:#f7fafc;
+      --card:#ffffff;
+      --radius:10px;
+      --max-width:1100px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+      color-scheme: light;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:var(--bg);color:#0f172a}
+    a{color:var(--brand)}
+    .container{max-width:var(--max-width);margin:0 auto;padding:1rem}
+    header.site-header{background:#fff;border-bottom:1px solid #e6e9ef;position:sticky;top:0;z-index:50}
+    .header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;max-width:var(--max-width);margin:0 auto;padding:0.8rem 1rem}
+    .logo{font-weight:700;color:var(--brand);margin:0;font-size:1.1rem}
+    nav.primary a{margin:0 0.5rem;color:var(--muted);text-decoration:none;font-size:0.95rem}
+    .call{background:var(--brand);color:#fff;padding:0.45rem 0.7rem;border-radius:8px;text-decoration:none;font-weight:600}
+    .hero{padding:2.5rem 0;background:linear-gradient(180deg,#fff,#f8fbff)}
+    .hero-inner{display:grid;grid-template-columns:1fr 420px;gap:1.5rem;align-items:center}
+    .hero-copy h1{margin:0 0 0.4rem;font-size:1.9rem}
+    .lead{color:var(--muted);max-width:48ch;margin-bottom:0.6rem}
+    .btn{display:inline-block;background:var(--brand);color:#fff;padding:0.6rem 1rem;border-radius:8px;text-decoration:none;font-weight:600}
+    .btn.ghost{background:transparent;color:var(--brand);border:1px solid var(--brand)}
+    .hero-media img{width:100%;border-radius:12px;display:block;object-fit:cover;height:100%}
+    .section{padding:2rem 0}
+    .section h2{margin:0 0 0.6rem}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+    .card{background:var(--card);padding:1rem;border-radius:var(--radius);box-shadow:0 1px 2px rgba(12,14,20,0.04);border:1px solid #eef2f7}
+    .contact-area{display:grid;grid-template-columns:1fr 320px;gap:1.25rem}
+    form label{display:block;margin-top:0.6rem;font-size:0.9rem}
+    input[type=text],input[type=email],textarea,select{width:100%;padding:0.6rem;border-radius:8px;border:1px solid #d6dae3;margin-top:0.25rem;font-size:0.95rem}
+    .form-note{color:var(--muted);font-size:0.9rem;margin-top:0.6rem}
+    .form-status{margin-top:0.75rem;font-weight:600}
+    footer.site-footer{padding:1rem 0;background:#fff;border-top:1px solid #e6e9ef;margin-top:2rem}
+    .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+    .small{font-size:0.9rem;color:var(--muted)}
+    /* Gallery */
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:0.5rem}
+    .gallery img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+    /* Responsive */
+    @media (max-width:1000px){
+      .hero-inner{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      .contact-area{grid-template-columns:1fr}
+      nav.primary{display:none}
+    }
+    @media (max-width:480px){
+      .hero-copy h1{font-size:1.4rem}
+      .hero-media img{height:180px}
+      .gallery img{height:110px}
+    }
+    /* Utility */
+    .meta{color:var(--muted);font-size:0.95rem}
+    .muted{color:var(--muted)}
+    .align-center{text-align:center}
+    .stack{display:flex;gap:0.5rem;flex-wrap:wrap}
+  </style>
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-inner" role="navigation" aria-label="Main">
+      <div class="stack" style="align-items:center;gap:0.75rem">
+        <div>
+          <div class="logo">Caro Group of Schools</div>
+          <div class="small muted">Kisii</div>
+        </div>
+      </div>
+
+      <nav class="primary" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div style="display:flex;gap:0.6rem;align-items:center">
+        <a class="call" href="tel:0741449727" aria-label="Call Caro Group of Schools">0741449727</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title">Welcome to Caro Group of Schools</h1>
+          <p class="lead">Nurturing bright futures in Kisii — we combine strong academics, sports, arts and character development to prepare students for success.</p>
+          <p class="meta"><strong>Location:</strong> Kisii · <strong>Phone:</strong> <a href="tel:0741449727">0741449727</a></p>
+          <p style="margin-top:1rem">
+            <a class="btn" href="#admissions">Apply Now</a>
+            <a class="btn ghost" href="#about" style="margin-left:0.5rem">Learn More</a>
+          </p>
+        </div>
+
+        <div class="hero-media card" aria-hidden="false">
+          <img src="https://images.unsplash.com/photo-1596496055702-7f06c9fc8a43?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=2" alt="Students in a classroom">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title">About Caro Group of Schools</h2>
+        <p class="muted">Caro Group of Schools in Kisii provides a supportive learning environment with qualified teachers, modern classrooms and a strong focus on values and academic achievement.</p>
+
+        <div style="margin-top:1rem" class="grid-3">
+          <div class="card">
+            <h3 style="margin:0 0 0.25rem">Experienced Teachers</h3>
+            <p class="small muted">Our faculty are trained and committed to helping each student reach their potential.</p>
+          </div>
+          <div class="card">
+            <h3 style="margin:0 0 0.25rem">Strong Academics</h3>
+            <p class="small muted">Comprehensive curriculum from early years through secondary, with exam preparation and enrichment.</p>
+          </div>
+          <div class="card">
+            <h3 style="margin:0 0 0.25rem">Holistic Growth</h3>
+            <p class="small muted">Sport, arts and leadership programs develop character and life skills.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" class="section" aria-labelledby="programs-title">
+      <div class="container">
+        <h2 id="programs-title">Programs</h2>
+        <div class="grid-3" style="margin-top:1rem">
+          <div class="card">
+            <h4 style="margin-top:0">Early Years</h4>
+            <p class="small muted">Play-based and foundational skills for children, focusing on safety and discovery.</p>
+          </div>
+          <div class="card">
+            <h4 style="margin-top:0">Primary School</h4>
+            <p class="small muted">Balanced curriculum with strong literacy and numeracy plus extracurricular activities.</p>
+          </div>
+          <div class="card">
+            <h4 style="margin-top:0">Secondary</h4>
+            <p class="small muted">Preparation for national exams and pathways to higher education and careers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 id="gallery-title">Gallery (sample)</h2>
+        <div class="gallery" style="margin-top:0.8rem">
+          <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=7e64b0a1c5e9f3e1" alt="Children reading">
+          <img src="https://images.unsplash.com/photo-1544717305-996b815c338c?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=8fe5b4e9e2c0b1f9" alt="Students outdoors">
+          <img src="https://images.unsplash.com/photo-1527689368864-3a821dbccc34?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=b52c0a6f7c17b4b2" alt="Classroom activities">
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions" class="section" aria-labelledby="admissions-title">
+      <div class="container">
+        <h2 id="admissions-title">Admissions</h2>
+        <p class="muted">Applications are open year-round. Contact our admissions team for availability, fees and application forms.</p>
+        <div style="margin-top:0.6rem">
+          <a class="btn" href="#contact">Contact Admissions</a>
+          <a class="btn ghost" href="mailto:info@carogroup.sch.ke?subject=Admissions Inquiry" style="margin-left:0.5rem">Email Admissions</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container contact-area">
+        <div class="card" aria-labelledby="contact-title">
+          <h2 id="contact-title">Contact Us</h2>
+
+          <form id="contactForm" novalidate>
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" placeholder="Your full name" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="text" placeholder="0741449727 or your number">
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+
+            <button class="btn" type="submit" style="margin-top:0.6rem">Send Message</button>
+            <p class="form-note">Or call: <a href="tel:0741449727">0741449727</a></p>
+            <p id="formStatus" class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <aside class="card" aria-label="Contact details">
+          <h3 style="margin-top:0">Get in touch</h3>
+          <p class="small"><strong>Address:</strong> Kisii, Kenya</p>
+          <p class="small"><strong>Phone:</strong> <a href="tel:0741449727">0741449727</a></p>
+          <p class="small"><strong>Email:</strong> <a href="mailto:info@carogroup.sch.ke">info@carogroup.sch.ke</a> (sample)</p>
+
+          <h4 style="margin-bottom:0.25rem">Opening Hours</h4>
+          <p class="small muted">Mon–Fri: 7:30 — 16:00<br>Sat: 8:00 — 12:00</p>
+
+          <div style="margin-top:0.75rem">
+            <a class="btn" href="tel:0741449727">Call Now</a>
+            <a class="btn ghost" href="mailto:info@carogroup.sch.ke" style="margin-left:0.5rem">Email</a>
+          </div>
+
+          <div style="margin-top:1rem">
+            <p class="small muted">Follow us: Facebook · Twitter · Instagram (sample)</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="small">&copy; <span id="year"></span> Caro Group of Schools — Kisii. All rights reserved.</div>
+      <div class="small">Contact: <a href="tel:0741449727">0741449727</a></div>
+    </div>
+  </footer>
+
+  <script>
+    // Dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple client-side validation + mailto fallback
+    (function(){
+      const form = document.getElementById('contactForm');
+      const status = document.getElementById('formStatus');
+
+      function validEmail(e){ return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e); }
+
+      form.addEventListener('submit', function(ev){
+        ev.preventDefault();
+        status.textContent = '';
+        status.style.color = '';
+
+        const name = form.name.value.trim();
+        const email = form.email.value.trim();
+        const phone = form.phone.value.trim();
+        const message = form.message.value.trim();
+
+        if(name.length < 2){ status.style.color = 'crimson'; status.textContent = 'Please enter your full name.'; return; }
+        if(!validEmail(email)){ status.style.color = 'crimson'; status.textContent = 'Please enter a valid email address.'; return; }
+        if(message.length < 6){ status.style.color = 'crimson'; status.textContent = 'Message is too short.'; return; }
+
+        // If you have no backend, offer a mailto fallback (opens user's email client).
+        const subject = encodeURIComponent('Inquiry from website — ' + name);
+        const bodyLines = [
+          'Name: ' + name,
+          'Email: ' + email,
+          'Phone: ' + phone,
+          '',
+          'Message:',
+          message
+        ];
+        const body = encodeURIComponent(bodyLines.join('\\n'));
+        // Use mailto to open default mail client. This is a fallback only.
+        const mailto = 'mailto:info@carogroup.sch.ke?subject=' + subject + '&body=' + body;
+        // Attempt to open mail client:
+        window.location.href = mailto;
+
+        // Show inline confirmation as well (since mail client may open)
+        status.style.color = 'green';
+        status.textContent = 'Thank you — your message is ready in your email app. You may also call 0741449727.';
+        form.reset();
+      });
+    })();
+  </script>
+</body>
+</html>
